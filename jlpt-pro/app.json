@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "語彙マスター",
+    "slug": "jlpt-pro",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#4F46E5"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.example.jlptpro"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#4F46E5"
+      },
+      "package": "com.example.jlptpro"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
